@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+scipy
+Pillow
+gradio
+tensorflow
+google-generativeai
+google-genai
+python-dotenv
